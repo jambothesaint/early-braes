@@ -112,6 +112,31 @@
       max-width: 660px;
       color: rgba(255, 255, 255, .86);
     }
+    .hero-trust {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      max-width: 900px;
+      margin: 2rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .hero-trust li {
+      padding: 1rem 1.15rem;
+      border: 1px solid rgba(255, 255, 255, .45);
+      border-radius: .85rem;
+      background: #173f37;
+      color: #fff;
+    }
+    .hero-trust strong {
+      display: block;
+      margin-bottom: .25rem;
+      font-size: 1.05rem;
+    }
+    .hero-trust span {
+      display: block;
+      font-size: .95rem;
+    }
     .btn-brand {
       background: var(--brand);
       border-color: var(--brand);
@@ -233,6 +258,7 @@
         background-position: 62% center;
       }
       .hero h1 { font-size: 2.7rem; }
+      .hero-trust { grid-template-columns: 1fr; }
       .section-padding { padding: 62px 0; }
       .navbar-brand img { max-height: 58px; }
     }
@@ -279,6 +305,20 @@
         There is no fee to use Early Braes. You and the companion choose whether to work together,
         agree the visits and price directly, and pay each other without Early Braes taking a cut.
       </p>
+      <ul class="hero-trust" aria-label="Early Braes at a glance">
+        <li>
+          <strong>Free introductions</strong>
+          <span>No placement fee and no percentage taken by Early Braes.</span>
+        </li>
+        <li>
+          <strong>You decide together</strong>
+          <span>Meet the companion and agree visits and price directly.</span>
+        </li>
+        <li>
+          <strong>Companionship only</strong>
+          <span>No personal care, medication administration or emergency support.</span>
+        </li>
+      </ul>
     </div>
   </header>
 
